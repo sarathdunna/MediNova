@@ -74,3 +74,9 @@ Or `docker compose up --build`. Use synthetic examples only in any public deploy
   evaluate) is covered by tests, including an end-to-end run on synthetic caches.
 - The encoder wrappers and the IU X-Ray parser are written against their libraries and data format but
   have not been run here: no data or weights are downloaded yet. Verify them in week 5.
+
+## Licence
+
+The code in this repository is MIT licensed. See [LICENSE](LICENSE).
+
+`src/medinova/data/chexbert.py` is a port of [stanfordmlgroup/CheXbert](https://github.com/stanfordmlgroup/CheXbert), and that project's own licence applies to the ported parts. Model weights and datasets are not part of this repository and stay under their own terms (see `data/README.md`).
